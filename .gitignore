@@ -1,6 +1,3 @@
-# 构建中间产物
-*.b64.txt
-
-# 临时序列化文件
-svg/s*.txt
-.solomd/
+node_modules/
+.cache/
+preview*.html

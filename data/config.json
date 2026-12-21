@@ -1,0 +1,153 @@
+{
+  "user": "cubeyu",
+  "name": "麦希屿",
+  "roles": "GEO · FDE · AI NATIVE · AI EDTECH",
+  "taglineZh": "打破信息差，分享 AI 有趣的用法。",
+  "taglineEn": "GEO, forward-deployed engineering and AI-native work; I break information gaps by sharing what AI can actually do.",
+  "stats": {
+    "stars": "STARS",
+    "repos": "REPOS",
+    "contributions": "CONTRIBUTIONS / YR"
+  },
+  "peaks": [
+    { "repo": "cubeyu/ViteEditor", "x": 0.58, "y": 0.45 },
+    { "repo": "cubeyu/ShuiMoHome", "x": 0.3, "y": 0.7 },
+    { "repo": "cubeyu/DonatePage", "x": 0.84, "y": 0.68 },
+    { "repo": "cubeyu/cubeyu-home", "x": 0.42, "y": 0.2 }
+  ],
+  "sections": [
+    {
+      "id": "featured",
+      "no": "01",
+      "zh": "代表作",
+      "en": "FEATURED",
+      "featured": {
+        "repo": "cubeyu/ViteEditor",
+        "kicker": "VITEPRESS · EDITOR",
+        "zh": "在浏览器里编辑、发布 VitePress 文章：双栏实时预览，图片直传，一键发布。",
+        "en": "Edit and publish VitePress posts in the browser: live preview, image upload and one-click publish."
+      },
+      "works": [
+        {
+          "repo": "cubeyu/cubeyu-home",
+          "kicker": "PERSONAL SITE",
+          "zh": "techisle.top 的家：瑞士编辑式极简风个人主页。",
+          "en": "Home of techisle.top: a Swiss-editorial minimal personal site."
+        },
+        {
+          "repo": "cubeyu/ShuiMoHome",
+          "kicker": "VUE 3 · INK WASH",
+          "zh": "水墨丹青风个人主页：宣纸为底、山水为屏。",
+          "en": "An ink-wash personal homepage in Vue 3: paper tones, mountain backdrop."
+        },
+        {
+          "repo": "cubeyu/DonatePage",
+          "kicker": "BLUEPRINT · STATIC",
+          "zh": "蓝图图纸风的捐赠页：收款码聚合、贡献热力图、昼夜双主题。",
+          "en": "A blueprint-style static donation page with QR codes, heatmap and dual themes."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "no": "02",
+      "zh": "更多作品",
+      "en": "MORE WORK",
+      "works": [
+        {
+          "repo": "cubeyu/IsleDesk",
+          "kicker": "RUST · WINDOWS",
+          "zh": "Windows 桌面美化套件：Dock、顶栏、桌面岛、台前调度与外观调度内核。",
+          "en": "A Windows desktop suite: dock, top bar, desktop island, stage switcher and theme kernel."
+        },
+        {
+          "repo": "cubeyu/Tako-Win",
+          "kicker": "WINDOWS · AGENT",
+          "zh": "Win 上的黏人智能体：看得见窗口、替你操作，发送键永远留给你。",
+          "en": "A clingy agent for Windows: it sees windows and acts for you; the send key stays yours."
+        },
+        {
+          "repo": "cubeyu/HueVibe",
+          "kicker": "WINDOWS · AMBIENT",
+          "zh": "跟着昼夜调主题、色温与亮度，还会提醒你起身休息的桌面伴侣。",
+          "en": "A Windows companion that follows day and night: theme, colour temperature, brightness, breaks."
+        },
+        {
+          "repo": "cubeyu/Ore-Market",
+          "kicker": "JAVA · MINECRAFT",
+          "zh": "矿石也有行情：Minecraft 里的一套拟真矿石股票市场。",
+          "en": "Ore Market: a realistic ore stock market inside Minecraft."
+        },
+        {
+          "repo": "cubeyu/CTools",
+          "kicker": "JAVA · SERVER",
+          "zh": "面向服务器管理员的多功能插件。",
+          "en": "A multi-functional plugin for server administrators."
+        }
+      ]
+    },
+    {
+      "id": "contrib",
+      "no": "03",
+      "zh": "参与",
+      "en": "CONTRIBUTIONS",
+      "chips": {
+        "issues": "issues ↗",
+        "prs": "PRs ↗"
+      },
+      "repos": [
+        {
+          "repo": "yetone/magpie",
+          "zh": "把各家订阅的模型额度汇成一个池子，Claude Code、Codex 等客户端随取随用。",
+          "en": "Pool every plan you pay for and use it from any agent client."
+        },
+        {
+          "repo": "AmintaCCCP/GithubStarsManager",
+          "zh": "AI 驱动的 GitHub 星标管理：语义搜索、自动分类与版本跟踪。",
+          "en": "AI-powered GitHub stars manager with semantic search and release tracking."
+        },
+        {
+          "repo": "aimod-cc/Agent2API",
+          "zh": "本地 AI 路由网关：复用各家客户端登录态，一个 base_url 调 50+ 家模型。",
+          "en": "A local AI routing gateway: reuse existing client logins behind one base URL."
+        },
+        {
+          "repo": "imsyy/DailyHot",
+          "zh": "今日热榜前端：一份页面收齐各大平台的实时热搜。",
+          "en": "A front end for the day's trending lists across every major platform."
+        },
+        {
+          "repo": "IntellectualSites/FastAsyncWorldEdit",
+          "zh": "Minecraft 的极速世界编辑插件，建造与地形改造的常用工具。",
+          "en": "Blazingly fast world manipulation for artists, builders and everyone else."
+        },
+        {
+          "repo": "godwit-email/godwit",
+          "zh": "开源的 AI 原生桌面邮件客户端，数据先在本地脱敏再交给模型。",
+          "en": "An open-source AI-native desktop mail client that masks data locally first."
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "no": "04",
+      "zh": "联系",
+      "en": "ELSEWHERE",
+      "links": [
+        { "label": "总览 · bonjour.bio ↗", "href": "https://bonjour.bio/cubeyu" },
+        { "label": "主页 · techisle.top ↗", "href": "https://techisle.top/" },
+        { "label": "邮箱 · cubeyu@aliyun.com ↗", "href": "mailto:cubeyu@aliyun.com" }
+      ]
+    },
+    {
+      "id": "year",
+      "no": "05",
+      "zh": "这一年",
+      "en": "THE PAST YEAR",
+      "total": "次贡献",
+      "peak": "最忙的一周",
+      "streak": "最长连续 {n} 天"
+    }
+  ],
+  "footer": "麦希屿 · CUBEYU"
+}
