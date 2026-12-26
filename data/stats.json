@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T13:34:25.596Z",
+ "fetchedAt": "2026-12-26T22:10:32.928Z",
  "followers": 15,
  "repos": 16,
  "stars": 17,
@@ -512,16 +512,16 @@
    "release": null
   },
   "yetone/magpie": {
-   "stars": 52490,
-   "forks": 5016,
+   "stars": 52555,
+   "forks": 5024,
    "language": "Go",
    "release": {
-    "tag": "v0.1.7760",
+    "tag": "v0.1.7790",
     "at": "2026-12-26"
    }
   },
   "AmintaCCCP/GithubStarsManager": {
-   "stars": 4098,
+   "stars": 4099,
    "forks": 211,
    "language": "TypeScript",
    "release": {
@@ -530,7 +530,7 @@
    }
   },
   "aimod-cc/Agent2API": {
-   "stars": 4151,
+   "stars": 4158,
    "forks": 1107,
    "language": "Rust",
    "release": {
@@ -540,7 +540,7 @@
   },
   "imsyy/DailyHot": {
    "stars": 917,
-   "forks": 656,
+   "forks": 655,
    "language": "Vue",
    "release": {
     "tag": "v1.1.0",
