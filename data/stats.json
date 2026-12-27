@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-27T06:08:22.277Z",
+ "fetchedAt": "2026-12-27T13:44:04.628Z",
  "followers": 15,
  "repos": 16,
  "stars": 17,
- "contributions": 1608,
+ "contributions": 1614,
  "days": [
   ["2025-12-28", 0],
   ["2025-12-29", 0],
@@ -369,9 +369,9 @@
   ["2026-12-24", 114],
   ["2026-12-25", 43],
   ["2026-12-26", 20],
-  ["2026-12-27", 3]
+  ["2026-12-27", 9]
  ],
- "upstreamIssues": 21,
+ "upstreamIssues": 22,
  "upstreamPrs": 2,
  "upstream": {
   "Archy-X/AuraMobs": {
@@ -388,6 +388,10 @@
   },
   "imsyy/DailyHot": {
    "issues": 2,
+   "prs": 0
+  },
+  "Nwflower/dsh-chat-import": {
+   "issues": 1,
    "prs": 0
   },
   "godwit-email/godwit": {
@@ -506,35 +510,35 @@
    "release": null
   },
   "yetone/magpie": {
-   "stars": 52613,
-   "forks": 5026,
+   "stars": 52719,
+   "forks": 5039,
    "language": "Go",
    "release": {
-    "tag": "v0.1.7830",
+    "tag": "v0.1.7855",
     "at": "2026-12-27"
    }
   },
   "AmintaCCCP/GithubStarsManager": {
-   "stars": 4100,
+   "stars": 4104,
    "forks": 211,
    "language": "TypeScript",
    "release": {
-    "tag": "v0.9.5",
-    "at": "2026-12-24"
+    "tag": "v0.9.6",
+    "at": "2026-12-27"
    }
   },
   "aimod-cc/Agent2API": {
-   "stars": 4165,
-   "forks": 1108,
+   "stars": 4173,
+   "forks": 1109,
    "language": "Rust",
    "release": {
-    "tag": "v3.7.6",
-    "at": "2026-12-26"
+    "tag": "v3.7.7",
+    "at": "2026-12-27"
    }
   },
   "imsyy/DailyHot": {
    "stars": 917,
-   "forks": 655,
+   "forks": 654,
    "language": "Vue",
    "release": {
     "tag": "v1.1.0",
