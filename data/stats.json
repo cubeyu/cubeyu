@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-29T07:29:12.436Z",
+ "fetchedAt": "2026-12-29T20:14:25.248Z",
  "followers": 15,
  "repos": 17,
  "stars": 16,
- "contributions": 1647,
+ "contributions": 1650,
  "days": [
   ["2025-12-28", 0],
   ["2025-12-29", 0],
@@ -371,7 +371,7 @@
   ["2026-12-26", 20],
   ["2026-12-27", 14],
   ["2026-12-28", 37],
-  ["2026-12-29", 3]
+  ["2026-12-29", 6]
  ],
  "upstreamIssues": 22,
  "upstreamPrs": 2,
@@ -512,16 +512,16 @@
    "release": null
   },
   "yetone/magpie": {
-   "stars": 53187,
-   "forks": 5100,
+   "stars": 53348,
+   "forks": 5126,
    "language": "Go",
    "release": {
-    "tag": "v0.1.7960",
+    "tag": "v0.1.8019",
     "at": "2026-12-29"
    }
   },
   "AmintaCCCP/GithubStarsManager": {
-   "stars": 4119,
+   "stars": 4121,
    "forks": 211,
    "language": "TypeScript",
    "release": {
@@ -530,11 +530,11 @@
    }
   },
   "aimod-cc/Agent2API": {
-   "stars": 4216,
-   "forks": 1119,
+   "stars": 4237,
+   "forks": 1122,
    "language": "Rust",
    "release": {
-    "tag": "v3.7.8",
+    "tag": "v3.7.9",
     "at": "2026-12-29"
    }
   },
@@ -561,8 +561,8 @@
    "forks": 54,
    "language": "Go",
    "release": {
-    "tag": "v1.49.0",
-    "at": "2026-12-22"
+    "tag": "v1.50.0",
+    "at": "2026-12-29"
    }
   }
  }
