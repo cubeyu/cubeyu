@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T06:55:01.457Z",
+ "fetchedAt": "2026-12-30T19:46:07.243Z",
  "followers": 15,
  "repos": 17,
  "stars": 16,
@@ -513,26 +513,26 @@
    "release": null
   },
   "yetone/magpie": {
-   "stars": 53486,
-   "forks": 5137,
+   "stars": 53663,
+   "forks": 5153,
    "language": "Go",
    "release": {
-    "tag": "v0.1.8055",
+    "tag": "v0.1.8082",
     "at": "2026-12-30"
    }
   },
   "AmintaCCCP/GithubStarsManager": {
-   "stars": 4124,
-   "forks": 211,
+   "stars": 4127,
+   "forks": 210,
    "language": "TypeScript",
    "release": {
-    "tag": "v0.9.6",
-    "at": "2026-12-27"
+    "tag": "v0.9.7",
+    "at": "2026-12-30"
    }
   },
   "aimod-cc/Agent2API": {
-   "stars": 4256,
-   "forks": 1123,
+   "stars": 4273,
+   "forks": 1126,
    "language": "Rust",
    "release": {
     "tag": "v3.7.10",
@@ -549,8 +549,8 @@
    }
   },
   "IntellectualSites/FastAsyncWorldEdit": {
-   "stars": 817,
-   "forks": 444,
+   "stars": 818,
+   "forks": 445,
    "language": "Java",
    "release": {
     "tag": "2.16.3",
@@ -558,7 +558,7 @@
    }
   },
   "godwit-email/godwit": {
-   "stars": 256,
+   "stars": 255,
    "forks": 54,
    "language": "Go",
    "release": {
