@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-31T06:57:23.416Z",
+ "fetchedAt": "2026-12-31T20:01:40.122Z",
  "followers": 15,
  "repos": 17,
  "stars": 16,
- "contributions": 1652,
+ "contributions": 1654,
  "days": [
   ["2025-12-28", 0],
   ["2025-12-29", 0],
@@ -370,10 +370,10 @@
   ["2026-12-25", 43],
   ["2026-12-26", 20],
   ["2026-12-27", 14],
-  ["2026-12-28", 37],
+  ["2026-12-28", 36],
   ["2026-12-29", 6],
   ["2026-12-30", 1],
-  ["2026-12-31", 1]
+  ["2026-12-31", 4]
  ],
  "upstreamIssues": 22,
  "upstreamPrs": 2,
@@ -514,17 +514,17 @@
    "release": null
   },
   "yetone/magpie": {
-   "stars": 53832,
-   "forks": 5168,
+   "stars": 54014,
+   "forks": 5187,
    "language": "Go",
    "release": {
-    "tag": "v0.1.8107",
+    "tag": "v0.1.8156",
     "at": "2026-12-31"
    }
   },
   "AmintaCCCP/GithubStarsManager": {
-   "stars": 4128,
-   "forks": 210,
+   "stars": 4132,
+   "forks": 212,
    "language": "TypeScript",
    "release": {
     "tag": "v0.9.7",
@@ -532,8 +532,8 @@
    }
   },
   "aimod-cc/Agent2API": {
-   "stars": 4286,
-   "forks": 1128,
+   "stars": 4302,
+   "forks": 1129,
    "language": "Rust",
    "release": {
     "tag": "v3.7.10",
@@ -551,7 +551,7 @@
   },
   "IntellectualSites/FastAsyncWorldEdit": {
    "stars": 818,
-   "forks": 445,
+   "forks": 446,
    "language": "Java",
    "release": {
     "tag": "2.16.3",
