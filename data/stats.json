@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2027-01-01T07:21:19.542Z",
+ "fetchedAt": "2027-01-01T20:10:47.913Z",
  "followers": 15,
  "repos": 17,
  "stars": 16,
- "contributions": 1655,
+ "contributions": 1656,
  "days": [
   ["2025-12-28", 0],
   ["2025-12-29", 0],
@@ -321,7 +321,7 @@
   ["2026-11-06", 22],
   ["2026-11-07", 3],
   ["2026-11-08", 1],
-  ["2026-11-09", 7],
+  ["2026-11-09", 6],
   ["2026-11-10", 0],
   ["2026-11-11", 0],
   ["2026-11-12", 0],
@@ -374,7 +374,7 @@
   ["2026-12-29", 6],
   ["2026-12-30", 1],
   ["2026-12-31", 4],
-  ["2027-01-01", 1]
+  ["2027-01-01", 3]
  ],
  "upstreamIssues": 22,
  "upstreamPrs": 2,
@@ -515,16 +515,16 @@
    "release": null
   },
   "yetone/magpie": {
-   "stars": 54096,
-   "forks": 5193,
+   "stars": 54215,
+   "forks": 5205,
    "language": "Go",
    "release": {
-    "tag": "v0.1.8185",
+    "tag": "v0.1.8230",
     "at": "2027-01-01"
    }
   },
   "AmintaCCCP/GithubStarsManager": {
-   "stars": 4134,
+   "stars": 4137,
    "forks": 212,
    "language": "TypeScript",
    "release": {
@@ -533,8 +533,8 @@
    }
   },
   "aimod-cc/Agent2API": {
-   "stars": 4307,
-   "forks": 1131,
+   "stars": 4325,
+   "forks": 1136,
    "language": "Rust",
    "release": {
     "tag": "v3.8.0",
@@ -555,13 +555,13 @@
    "forks": 446,
    "language": "Java",
    "release": {
-    "tag": "2.16.3",
-    "at": "2026-11-21"
+    "tag": "2.17.0",
+    "at": "2027-01-01"
    }
   },
   "godwit-email/godwit": {
-   "stars": 257,
-   "forks": 55,
+   "stars": 258,
+   "forks": 56,
    "language": "Go",
    "release": {
     "tag": "v1.50.0",
